@@ -1,0 +1,232 @@
+{
+  "updatedAt": 1797219073838,
+  "settings": {
+    "email": "solanoalvaro1996@gmail.com",
+    "location": "Salta Capital, Argentina",
+    "github": "https://github.com/alvarosolano-dev",
+    "linkedin": "https://www.linkedin.com/in/raul-alvaro-solano/",
+    "passHash": "dcd4b79fbb758884ba797688432d728112d2395e74aae0d55455029444ecad57"
+  },
+  "profile": {
+    "name": "Raul Alvaro Solano",
+    "sub": "Estudiante de Contador, auditor junior y desarrollador. La persona detrás de AS.",
+    "img": "perfil",
+    "about": [
+      "Estudiante avanzado de Contador Público Nacional en la UNSa y junior en auditoría y contabilidad en Salta. Trabajo con estados contables, conciliaciones, sueldos, IVA y Monotributo.",
+      "También programo: herramientas en Python y VBA y páginas web que hacen el trabajo contable más rápido y confiable. Todo lo que ves firmado como AS lo hice yo."
+    ],
+    "footer": "AS · Alvaro Solano · Contabilidad, auditoría y desarrollo"
+  },
+  "experience": [
+    {
+      "id": "junior-en-auditoria-y-contabilidad",
+      "name": "Junior en Auditoría y Contabilidad",
+      "sub": "MDV Auditoría y Consultoría · Salta",
+      "date": "Jul 2025 – hoy",
+      "items": [
+        "Preparación y armado de estados contables y ajuste por inflación",
+        "Control de percepciones, egresos y ventas",
+        "Arqueos de caja e inventarios en distintas empresas",
+        "Conciliaciones bancarias, de clientes y de proveedores"
+      ],
+      "active": true
+    },
+    {
+      "id": "asistente-contable",
+      "name": "Asistente Contable",
+      "sub": "Estudio Contable Guadalupe Mc Murrer · Salta",
+      "date": "Ago 2024 – Jul 2025",
+      "items": [
+        "Liquidación de sueldos por convenio (comercio, hoteles, tabacaleros)",
+        "Altas y bajas de trabajadores en ARCA",
+        "Estados contables para cooperativas",
+        "Monotributo e IVA: altas, recategorizaciones y papeles de trabajo"
+      ],
+      "active": true
+    },
+    {
+      "id": "asistente-administrativo-y-soporte-tecni",
+      "name": "Asistente Administrativo y Soporte Técnico",
+      "sub": "GyG System · El Calafate (beca)",
+      "date": "Feb – Dic 2023",
+      "items": [
+        "Gestión administrativa de sistemas y soporte a usuarios",
+        "Redes sociales institucionales y diseño gráfico"
+      ],
+      "active": true
+    },
+    {
+      "id": "vendedor",
+      "name": "Vendedor",
+      "sub": "Salta Capital",
+      "date": "2018 – 2021",
+      "items": [
+        "Venta directa, gestión de clientes e inventario"
+      ],
+      "active": true
+    }
+  ],
+  "projects": [
+    {
+      "id": "conversor-de-facturas-a-formato-arca",
+      "name": "Conversor de facturas a formato ARCA",
+      "sub": "Demo publicada",
+      "category": "doc",
+      "img": "",
+      "desc": "Lee facturas en PDF o en foto y arma el Excel de Comprobantes de Compras con el formato oficial de ARCA, ordenado por fecha.",
+      "items": [
+        "Detecta duplicados por archivo y por CUIT, tipo, punto de venta y número",
+        "Agrega solapas de control, duplicadas y errores para revisar",
+        "Lee comprobantes escaneados con Gemini o Claude"
+      ],
+      "tech": "Python · pandas · openpyxl · Google Colab",
+      "link": "https://github.com/alvarosolano-dev/democonversor-de-facturas",
+      "active": true
+    },
+    {
+      "id": "sistema-de-analisis-de-estados-contables",
+      "name": "Sistema de análisis de estados contables",
+      "sub": "En desarrollo",
+      "category": "chart",
+      "img": "",
+      "desc": "Análisis basado en reglas contables, sin IA. El resultado es siempre el mismo y se le puede explicar a un auditor.",
+      "items": [
+        "Pensado para balances argentinos con ajuste por inflación",
+        "Cada indicador viene con una conclusión en lenguaje simple",
+        "Muestra de qué cuentas sale cada número"
+      ],
+      "tech": "Python · Reglas contables",
+      "link": "",
+      "active": true
+    },
+    {
+      "id": "lectorpdf",
+      "name": "LectorPDF",
+      "sub": "Terminada",
+      "category": "doc",
+      "img": "",
+      "desc": "Lector de PDF - Para Android - Sin anuncios y liviano",
+      "items": [],
+      "tech": "Android · PDF · ToolPDF",
+      "link": "https://alvarosolano-dev.github.io/LectorPDF/",
+      "active": true
+    },
+    {
+      "id": "alma-de-arriero",
+      "name": "Alma de Arriero",
+      "sub": "Publicada",
+      "category": "web",
+      "img": "",
+      "desc": "Pagina de Emprendimiento Personal de Vinos Mendocinos, con entregas en Salta Capital y El Calafate",
+      "items": [],
+      "tech": "HTML",
+      "link": "https://alvarosolano-dev.github.io/alma-de-arriero/",
+      "active": true
+    },
+    {
+      "id": "conversor-universal-xlxs",
+      "name": "Conversor Universal .xlxs",
+      "sub": "Terminada",
+      "category": "code",
+      "img": "",
+      "desc": "TXT con cualquier separador, CSV, PDF, JSON, XML y planillas viejas. El programa detecta el formato solo, te muestra cómo va a quedar y une todo en un único .xlsx con total general.",
+      "items": [],
+      "tech": "TXT · CSV · Ancho fijo · PDF · JSON · XML · XLS · XLSX · ODS · HTML · DBF · Parquet · SPSS · Stata · SAS",
+      "link": "https://alvarosolano-dev.github.io/conversor-universal-xlsx/",
+      "active": true
+    },
+    {
+      "id": "degrabador-inteligente",
+      "name": "Degrabador Inteligente",
+      "sub": "Publicada",
+      "category": "web",
+      "img": "",
+      "desc": "Desgrabador Inteligente: aplicación web que transcribe clases, reuniones y entrevistas y genera informes en Word o PDF con IA (Google Gemini o Claude Haiku). Cada usuario usa su propia API key, que nunca sale del navegador. Publicada gratis en GitHub Pages.",
+      "items": [
+        "Desgrabador Inteligente, by AS",
+        "Desarrollé una aplicación web open source que convierte audios de clases, reuniones y entrevistas en informes estructurados en Word o PDF. La migré de una app de escritorio en Python para Windows (400 MB) a una página estática y liviana que funciona en cualquier navegador.",
+        "Usa dos motores de IA: Google Gemini (procesa el audio directamente) y Claude Haiku (con transcripción local mediante Whisper en el navegador).",
+        "Es privada: cada usuario usa su propia API key y nada pasa por servidores propios.",
+        "Tiene exportación a Word y PDF, vista previa y cancelación del proceso.",
+        "Está desplegada en GitHub Pages."
+      ],
+      "tech": "JavaScript · HTML/CSS · Web Workers · Gemini API · Anthropic API · Transformers.js (Whisper) · GitHub Pages · docx.js",
+      "link": "https://alvarosolano-dev.github.io/desgrabador-inteligente/",
+      "active": true
+    }
+  ],
+  "education": [
+    {
+      "id": "contador-publico-nacional",
+      "name": "Contador Público Nacional",
+      "sub": "Universidad Nacional de Salta (UNSa) · cuarto año cursado",
+      "date": "En curso",
+      "active": true
+    },
+    {
+      "id": "se-programar",
+      "name": "Sé Programar",
+      "sub": "Argentina Programa",
+      "date": "2021",
+      "active": true
+    },
+    {
+      "id": "cursos",
+      "name": "Cursos",
+      "sub": "Consolidación bancaria · Ajuste por inflación",
+      "date": "",
+      "active": true
+    }
+  ],
+  "skills": [
+    {
+      "id": "contabilidad-e-impuestos",
+      "name": "Contabilidad e impuestos",
+      "items": [
+        "Estados contables",
+        "Auditoría",
+        "Conciliaciones",
+        "Liquidación de sueldos",
+        "IVA",
+        "Monotributo",
+        "Ajuste por inflación"
+      ],
+      "active": true
+    },
+    {
+      "id": "sistemas-contables",
+      "name": "Sistemas contables",
+      "items": [
+        "Holistor",
+        "Conta",
+        "Acompy",
+        "ARCA"
+      ],
+      "active": true
+    },
+    {
+      "id": "programacion",
+      "name": "Programación",
+      "items": [
+        "Python",
+        "VBA",
+        "Java",
+        "HTML"
+      ],
+      "active": true
+    },
+    {
+      "id": "ofimatica-y-diseno",
+      "name": "Ofimática y diseño",
+      "items": [
+        "Excel avanzado",
+        "Word",
+        "PowerPoint",
+        "Diseño gráfico",
+        "Community management"
+      ],
+      "active": true
+    }
+  ],
+  "languages": []
+}
